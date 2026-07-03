@@ -1,207 +1,123 @@
 {
   "_arquivo": "bot/codigos/handlers/command/bebadoConfig.json",
-  "titulo": "👏🍻 *DﾑMﾑS* 💃🔥 *Dﾑ NIGӇԵ* 💃🎶🍾🍸\n\n 🍺 *TESTE DO BÊBADO* 🍺\n━━━━━━━━━━━━━━━━━━\n🍻 *MEDIDOR DE PORRE* 🍻",
+  "titulo": "👏🍻 *DﾑMﾑS* 💃🔥 *Dﾑ NIGӇԵ* 💃🎶🍾🍸\n🍺 *TESTE DO BÊBADO* 🍺\n━━━━━━━━━━━━━━━━━━━━\n🍻 *MEDIDOR DE PORRE* 🍻",
   "barraTamanho": 10,
-  "blocoCheio": "🟥",
+  "blocoCheio": "🟫",
   "blocoVazio": "⬜",
+  "setaCheia": "▰",
+  "setaVazia": "▱",
   "classificacoes": [
     {
       "min": 0,
-      "max": 7,
-      "nome": "Bebeu Yakult",
-      "emoji": "🥤",
+      "max": 10,
+      "nome": "Motorista da Rodada",
+      "emoji": "🚗",
       "cor": "🟢"
     },
     {
-      "min": 8,
-      "max": 14,
-      "nome": "Estagiário da Cachaça",
-      "emoji": "🍺",
+      "min": 11,
+      "max": 25,
+      "nome": "Alegre Demais",
+      "emoji": "😆",
       "cor": "🟢"
     },
     {
-      "min": 15,
-      "max": 21,
-      "nome": "Sócio do Boteco",
-      "emoji": "🍻",
-      "cor": "🔵"
-    },
-    {
-      "min": 22,
-      "max": 28,
-      "nome": "Perigo no Zap",
-      "emoji": "📱",
-      "cor": "🔵"
-    },
-    {
-      "min": 29,
-      "max": 35,
+      "min": 26,
+      "max": 40,
       "nome": "Ligador de Ex",
       "emoji": "📞",
-      "cor": "🟡"
+      "cor": "🔵"
     },
     {
-      "min": 36,
-      "max": 42,
-      "nome": "Ainda Consegue Fazer Pix",
-      "emoji": "💸",
-      "cor": "🟡"
-    },
-    {
-      "min": 43,
-      "max": 50,
-      "nome": "Vergonha da Família",
-      "emoji": "🤡",
-      "cor": "🟠"
-    },
-    {
-      "min": 51,
+      "min": 41,
       "max": 60,
-      "nome": "CPF Cancelado",
-      "emoji": "🚨",
-      "cor": "🟠"
+      "nome": "Rei da Sofrência",
+      "emoji": "🎤",
+      "cor": "🟡"
     },
     {
       "min": 61,
-      "max": 70,
-      "nome": "Patrimônio do SAMU",
-      "emoji": "🤯",
+      "max": 80,
+      "nome": "Dançarino de Poste",
+      "emoji": "💃",
       "cor": "🟠"
     },
     {
-      "min": 71,
-      "max": 80,
-      "nome": "Cliente VIP do Engov",
-      "emoji": "🚑",
-      "cor": "🔴"
-    },
-    {
       "min": 81,
-      "max": 87,
-      "nome": "Só Anda de Uber",
-      "emoji": "🚕",
+      "max": 95,
+      "nome": "Sem Condições",
+      "emoji": "🤪",
       "cor": "🔴"
     },
     {
-      "min": 88,
-      "max": 93,
-      "nome": "Campeão do \"Só Mais Uma\"",
-      "emoji": "🏆",
-      "cor": "🔴"
-    },
-    {
-      "min": 94,
-      "max": 98,
-      "nome": "Procurado em 12 Botecos",
-      "emoji": "☠️",
-      "cor": "🔴"
-    },
-    {
-      "min": 99,
+      "min": 96,
       "max": 100,
-      "nome": "Lenda Viva da Ressaca",
-      "emoji": "👑",
+      "nome": "Lenda do Bar",
+      "emoji": "🍺👑🐐",
       "cor": "🔴"
     }
   ],
   "frasesPorNivel": {
-    "Bebeu Yakult": [
-      { "emoji": "🥤", "texto": "Ainda está perguntando se a cerveja tem álcool." },
-      { "emoji": "😴", "texto": "O bafômetro bocejou de tédio." },
-      { "emoji": "💧", "texto": "Tomou um gole e já pediu água." },
-      { "emoji": "👃", "texto": "Só sentiu o cheiro da cerveja." },
-      { "emoji": "🧠", "texto": "Ainda consegue recitar a senha do Wi-Fi de cabeça." }
+    "Motorista da Rodada": [
+      { "emoji": "🥤", "texto": "Ainda está só no refrigerante." },
+      { "emoji": "🔑", "texto": "Já se ofereceu pra dirigir a galera." },
+      { "emoji": "🧊", "texto": "Pediu gelo achando que era chique." },
+      { "emoji": "😐", "texto": "Continua com a mesma cerveja da primeira hora." },
+      { "emoji": "🕐", "texto": "Olhou no relógio e disse 'ainda é cedo pra isso'." }
     ],
-    "Estagiário da Cachaça": [
-      { "emoji": "😂", "texto": "Já começou a rir de qualquer coisa." },
-      { "emoji": "🔊", "texto": "Tá falando um pouquinho mais alto que o normal." },
-      { "emoji": "🤞", "texto": "Jurou que vai beber só mais uma." },
-      { "emoji": "🤝", "texto": "Já chamou um desconhecido de parceiro." },
-      { "emoji": "😤", "texto": "Começou a ficar corajoso sem motivo." }
-    ],
-    "Sócio do Boteco": [
-      { "emoji": "🍻", "texto": "O garçom já sabe seu pedido de cabeça." },
-      { "emoji": "🪑", "texto": "Já está escolhendo a próxima mesa." },
-      { "emoji": "👋", "texto": "Tá cumprimentando todo mundo como se fosse amigo." },
-      { "emoji": "🎤", "texto": "Começou a cantar sem perceber." },
-      { "emoji": "🍟", "texto": "Já pediu porção pra mesa inteira." }
-    ],
-    "Perigo no Zap": [
-      { "emoji": "📵", "texto": "Escondam o celular imediatamente." },
-      { "emoji": "💔", "texto": "Já abriu a conversa da ex." },
-      { "emoji": "📝", "texto": "Tá digitando um textão que vai apagar amanhã." },
-      { "emoji": "🖼️", "texto": "Mandou figurinha achando que era foto." },
-      { "emoji": "🎙️", "texto": "Já começou a mandar áudio de 5 minutos." }
+    "Alegre Demais": [
+      { "emoji": "😆", "texto": "Já está sorrindo para todo mundo." },
+      { "emoji": "🤳", "texto": "Quer tirar foto com todo mundo do bar." },
+      { "emoji": "🙌", "texto": "Achou a piada mais engraçada do mundo." },
+      { "emoji": "🎉", "texto": "Já declarou que essa é a melhor noite da vida." },
+      { "emoji": "🥂", "texto": "Brindou três vezes em cinco minutos." }
     ],
     "Ligador de Ex": [
-      { "emoji": "🙄", "texto": "Disse que era só pra saber como ela estava." },
-      { "emoji": "💭", "texto": "Já ensaiou um 'volta pra mim'." },
+      { "emoji": "📞", "texto": "Já ensaiou um \"volta pra mim\"." },
+      { "emoji": "💔", "texto": "Abriu conversa antiga às 03:17." },
+      { "emoji": "🎵", "texto": "Colocou sofrência no último volume." },
       { "emoji": "📇", "texto": "Abriu a lista de contatos perigosos." },
-      { "emoji": "🎧", "texto": "Tá ouvindo sofrência e pensando besteira." },
-      { "emoji": "☎️", "texto": "O dedo já está tremendo no botão de ligar." }
+      { "emoji": "👀", "texto": "Já stalkeou o perfil três vezes." }
     ],
-    "Ainda Consegue Fazer Pix": [
-      { "emoji": "💰", "texto": "Prometeu pagar a conta de todo mundo." },
-      { "emoji": "🤑", "texto": "Disse 'depois vocês me fazem o Pix'." },
-      { "emoji": "💸", "texto": "Tá distribuindo dinheiro que nem tem." },
-      { "emoji": "🍽️", "texto": "Já falou que hoje é por conta dele." },
-      { "emoji": "😱", "texto": "A carteira já entrou em pânico." }
+    "Rei da Sofrência": [
+      { "emoji": "🎤", "texto": "Já colocou música triste e está refletindo sobre a vida." },
+      { "emoji": "😢", "texto": "Falou 'ninguém me entende' pro copo vazio." },
+      { "emoji": "📝", "texto": "Começou a escrever um textão filosófico." },
+      { "emoji": "🍷", "texto": "Trocou o resto da bebida por vinho barato." },
+      { "emoji": "🌧️", "texto": "Jura que hoje a noite tá mais chuvosa que o normal." }
     ],
-    "Vergonha da Família": [
-      { "emoji": "📸", "texto": "Amanhã ninguém vai deixar esquecer." },
-      { "emoji": "🤦", "texto": "Já começou a passar vergonha em público." },
-      { "emoji": "🎪", "texto": "Virou atração principal do bar." },
-      { "emoji": "😆", "texto": "Até os desconhecidos estão rindo." },
-      { "emoji": "🗣️", "texto": "Vai render assunto por meses." }
+    "Dançarino de Poste": [
+      { "emoji": "💃", "texto": "Qualquer lugar virou pista de dança." },
+      { "emoji": "🕺", "texto": "Já inventou uma coreografia nova." },
+      { "emoji": "🔊", "texto": "Pediu pro DJ tocar 'aquela' música de novo." },
+      { "emoji": "🪑", "texto": "Subiu na cadeira sem ninguém pedir." },
+      { "emoji": "🎶", "texto": "Tá cantando errado e não percebe." }
     ],
-    "CPF Cancelado": [
-      { "emoji": "🚫", "texto": "Nem o CPF quer assumir essa responsabilidade." },
-      { "emoji": "😵", "texto": "A dignidade pediu demissão." },
-      { "emoji": "🧩", "texto": "O juízo foi embora faz tempo." },
-      { "emoji": "🤪", "texto": "Entrou oficialmente no modo sem noção." },
-      { "emoji": "❓", "texto": "Amanhã vai perguntar o que aconteceu." }
+    "Sem Condições": [
+      { "emoji": "🤪", "texto": "Conversa enrolada e decisões questionáveis." },
+      { "emoji": "🧩", "texto": "Já perdeu completamente o fio da meada." },
+      { "emoji": "🚪", "texto": "Tentou sair pela porta errada duas vezes." },
+      { "emoji": "🗣️", "texto": "Está discutindo com alguém que nem está lá." },
+      { "emoji": "🍽️", "texto": "Pediu comida que nem estava no cardápio." }
     ],
-    "Patrimônio do SAMU": [
-      { "emoji": "🤗", "texto": "Já está abraçando desconhecido e chamando todo mundo de 'meu patrão'." },
-      { "emoji": "🏍️", "texto": "Tentou destrancar a moto do vizinho." },
-      { "emoji": "🔁", "texto": "Já contou a mesma história cinco vezes." },
-      { "emoji": "👨‍🍳", "texto": "Virou melhor amigo do garçom." },
-      { "emoji": "🚦", "texto": "Tá conversando com um poste." }
-    ],
-    "Cliente VIP do Engov": [
-      { "emoji": "💊", "texto": "O Engov já conhece seu CPF." },
-      { "emoji": "🏥", "texto": "A farmácia agradece sua fidelidade." },
-      { "emoji": "📅", "texto": "A ressaca de amanhã já confirmou presença." },
-      { "emoji": "😩", "texto": "O café da manhã vai ser só arrependimento." },
-      { "emoji": "💧", "texto": "A água nunca foi tão importante." }
-    ],
-    "Só Anda de Uber": [
-      { "emoji": "🚗", "texto": "Nem lembra onde estacionou." },
-      { "emoji": "🗣️", "texto": "Já está negociando com o motorista." },
-      { "emoji": "💤", "texto": "Vai dormir no banco de trás." },
-      { "emoji": "📍", "texto": "O Uber já decorou seu endereço." },
-      { "emoji": "💳", "texto": "Já perguntou se o motorista aceita PIX." }
-    ],
-    "Campeão do \"Só Mais Uma\"": [
-      { "emoji": "🔟", "texto": "Falou 'só mais uma' pela décima vez." },
-      { "emoji": "🔒", "texto": "O bar já vai fechar e ele continua." },
-      { "emoji": "🙅", "texto": "Ninguém acredita mais quando diz que vai embora." },
-      { "emoji": "🔢", "texto": "Já perdeu a conta de quantas foram." },
-      { "emoji": "♾️", "texto": "A última nunca é a última." }
-    ],
-    "Procurado em 12 Botecos": [
-      { "emoji": "🎤", "texto": "Foi banido por cantar alto demais." },
-      { "emoji": "🏷️", "texto": "Os bares já sabem seu nome." },
-      { "emoji": "📖", "texto": "Entrou para a lista de lendas da cidade." },
-      { "emoji": "🏖️", "texto": "Até o garçom pediu férias." },
-      { "emoji": "🌪️", "texto": "Sua fama chegou antes de você." }
-    ],
-    "Lenda Viva da Ressaca": [
-      { "emoji": "🔓", "texto": "Já desbloqueou o modo chefão da cachaça." },
-      { "emoji": "📉", "texto": "Nem o bafômetro conseguiu calcular esse nível." },
-      { "emoji": "🗓️", "texto": "A ressaca de amanhã já está marcada no calendário." },
-      { "emoji": "📚", "texto": "Seu nome virou história contada nos bares." },
-      { "emoji": "🍻", "texto": "Parabéns! Você alcançou o nível máximo da zoeira." }
+    "Lenda do Bar": [
+      { "emoji": "👑", "texto": "Virou patrimônio histórico da mesa." },
+      { "emoji": "📖", "texto": "Essa noite já virou lenda contada nos próximos rounds." },
+      { "emoji": "🏆", "texto": "Ninguém mais vai bater esse recorde." },
+      { "emoji": "🔥", "texto": "O bar inteiro parou pra assistir." },
+      { "emoji": "🐐", "texto": "Alcançou o nível máximo da zoeira." }
     ]
-  }
+  },
+  "vereditos": [
+    "Eu tô bem, só tomei duas...",
+    "Amanhã eu paro, hoje não.",
+    "Isso não vai parar nas redes sociais, né?",
+    "Só um golinho a mais não mata ninguém.",
+    "Depois dessa, só água de coco.",
+    "Já pedi Uber, juro que já pedi.",
+    "Essa é a última, prometo de coração.",
+    "Amanhã ninguém vai lembrar disso... eu espero.",
+    "Segunda-feira eu começo a academia.",
+    "Foi mal aí, gente, o Engov já tá na mochila."
+  ]
 }
